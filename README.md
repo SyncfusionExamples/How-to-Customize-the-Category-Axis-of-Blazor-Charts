@@ -1,4 +1,4 @@
-# How to Customize the Category Axis of Blazor Charts
+# How to customize the category axis of Blazor Charts
 
 ## Overview
 
@@ -6,7 +6,7 @@ This sample demonstrates how to customize the category axis in Syncfusion [Blazo
 
 The project is implemented as a Blazor application and focuses specifically on category-axis customization scenarios within chart visualizations.
 
-## Key Features
+## Features
 
 - Demonstrates category-axis configuration in the Syncfusion Blazor Chart component.
 - Uses category-based data for chart rendering.
@@ -16,34 +16,34 @@ The project is implemented as a Blazor application and focuses specifically on c
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET 10.0 SDK
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open the solution file.
-3. Restore all NuGet packages.
-4. Set the application project as the startup project if required.
-5. Build the solution.
-6. Run the project using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`CategoryAxisSample.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory containing the `.csproj` file.
+* Checkout this project to a location in your disk.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Navigate to the repository root.
 
 ```bash
+cd How-to-Customize-the-Category-Axis-of-Blazor-Charts
 dotnet restore
 dotnet run
 ```
 
-4. Open the local application URL displayed after the application starts.
+Open the URL displayed in the terminal after the application starts.
 
-## Support and Feedback
+## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.

@@ -30,14 +30,19 @@ The project is implemented as a Blazor application and focuses specifically on c
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `CategoryAxisSample.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd How-to-Customize-the-Category-Axis-of-Blazor-Charts
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
